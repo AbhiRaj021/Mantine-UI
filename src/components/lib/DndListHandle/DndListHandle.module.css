@@ -1,0 +1,67 @@
+/* .item {
+  display: flex;
+  align-items: center;
+  border-radius: var(--mantine-radius-md);
+  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
+  padding: var(--mantine-spacing-sm) var(--mantine-spacing-lg);
+  padding-left: calc(var(--mantine-spacing-xl) - var(--mantine-spacing-md));
+  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-5));
+  margin-bottom: var(--mantine-spacing-sm);
+}
+
+.itemDragging {
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.symbol {
+  font-size: 30px;
+  font-weight: 700;
+  width: 60px;
+}
+
+.dragHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: light-dark(var(--mantine-color-gray-6), var(--mantine-color-dark-1));
+  margin-right: var(--mantine-spacing-lg);
+} */
+
+.item {
+  display: flex;
+  align-items: center;
+  border-radius: var(--mantine-radius-md);
+  border: 1px solid #e5e7eb; /* light gray border */
+  padding: var(--mantine-spacing-sm) var(--mantine-spacing-lg);
+  padding-left: calc(var(--mantine-spacing-xl) - var(--mantine-spacing-md));
+  background-color: #ffffff; /* force white background */
+  color: #000000; /* force black text */
+  margin-bottom: var(--mantine-spacing-sm);
+}
+
+/* Ensure nested text also stays black */
+.item * {
+  color: inherit;
+}
+
+.itemDragging {
+  box-shadow: var(--mantine-shadow-sm);
+}
+
+.symbol {
+  font-size: 30px;
+  font-weight: 700;
+  width: 60px;
+  color: inherit; /* keep black */
+}
+
+.dragHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #6b7280; /* neutral gray for handle icon; change to #000 if you want black */
+  margin-right: var(--mantine-spacing-lg);
+  /* If you want the handle also black, use: color: #000000; */
+}
